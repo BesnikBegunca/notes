@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "981288531122",
+    "project_id": "techstore-a6930",
+    "storage_bucket": "techstore-a6930.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981288531122:android:3b15ae292574087c0c85ab",
+        "android_client_info": {
+          "package_name": "com.example.xstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHdfER-LlcwsxuZ9yvGM9uI_K74Ka7x4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981288531122:android:8f477ff583d2b58e0c85ab",
+        "android_client_info": {
+          "package_name": "com.example.ystore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHdfER-LlcwsxuZ9yvGM9uI_K74Ka7x4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
